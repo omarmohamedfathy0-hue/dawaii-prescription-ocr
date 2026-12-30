@@ -1,0 +1,36 @@
+# Environment and credentials
+.env*
+*.pem
+*.key
+*.log
+kaggle.json
+credentials*.json
+# Local images, labels, outputs and checkpoints
+data/
+outputs/
+artifacts/
+checkpoints/
+*.csv
+*.tsv
+*.jsonl
+*.json
+*.parquet
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.tif*
+*.webp
+*.pdf
+*.safetensors
+*.pt
+*.pth
+*.bin
+# Development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
