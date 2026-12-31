@@ -1,8 +1,12 @@
 # DAWAII · Prescription OCR research
 
-**Can a small adapter improve line transcription while preserving uncertainty?** DAWAII compares a frozen Qwen3-VL model and a QLoRA adapter on the same held-out document images. The evaluation keeps the original predictions, counts missed and extra items, and tracks unreadable lines separately.
+**Can a small adapter improve line transcription while preserving uncertainty?** DAWAII implements an experiment for comparing a frozen Qwen3-VL model and a QLoRA adapter on the same held-out synthetic document images. The evaluation keeps the original predictions, counts missed and extra items, and tracks unreadable lines separately.
 
 This is an experimental document transcription project. The walkthrough uses pictures of stationery lists. Use synthetic documents only. The project has no clinical validation and must never guide treatment or dispensing.
+
+## Current evaluation · December 31, 2026
+
+The evidence covers the scorer, input validation and simulated-response tests. **No verified base-model/adapter performance comparison was completed.** A matching verified base checkpoint, trained adapter and disjoint labeled synthetic document splits are required before reporting VLM transcription performance. No clinical performance is claimed.
 
 ## Try the evaluator in under a minute
 
